@@ -1,3 +1,7 @@
+* [内線]　
+   * [内線をかける]()
+   * [内線を代わりに出る]()
+
 * [電話帳操作]　
    * [電話帳の登録](https://github.com/msfminue/tel/wiki/%E9%9B%BB%E8%A9%B1%E5%B8%B3%E3%81%AE%E7%99%BB%E9%8C%B2)
    * [電話番号の変更](https://github.com/msfminue/tel/wiki/%E9%9B%BB%E8%A9%B1%E5%B8%B3%E3%81%AE%E5%A4%89%E6%9B%B4%E3%80%80%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7%E3%81%AE%E5%A4%89%E6%9B%B4)
