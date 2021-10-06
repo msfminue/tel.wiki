@@ -1,17 +1,17 @@
+* [電話をかける]　
+   * [短縮番号で電話をかける](https://github.com/msfminue/tel/wiki/%E7%9F%AD%E7%B8%AE%E7%95%AA%E5%8F%B7%E3%81%A7%E9%9B%BB%E8%A9%B1%E3%82%92%E3%81%8B%E3%81%91%E3%82%8B)
+   * [名称で検索して電話をかける](https://github.com/msfminue/tel/wiki/%E5%90%8D%E7%A7%B0%E3%81%A7%E6%A4%9C%E7%B4%A2%E3%81%97%E3%81%A6%E9%9B%BB%E8%A9%B1%E3%82%92%E3%81%8B%E3%81%91%E3%82%8B)
+   * [履歴から電話をかける](https://github.com/msfminue/tel/wiki/%E5%B1%A5%E6%AD%B4%E3%81%8B%E3%82%89%E9%9B%BB%E8%A9%B1%E3%82%92%E3%81%8B%E3%81%91%E3%82%8B)
+
 * [内線]　
    * [内線をかける](https://github.com/msfminue/tel/wiki/%E5%86%85%E7%B7%9A%E3%82%92%E3%81%8B%E3%81%91%E3%82%8B)
-   * [内線を代わりに出る]()
+   * [内線を代わりに出る](https://github.com/msfminue/tel/wiki/%E5%86%85%E7%B7%9A%E3%82%92%E4%BB%A3%E3%82%8F%E3%82%8A%E3%81%AB%E5%87%BA%E3%82%8B)
 
 * [電話帳操作]　
    * [電話帳の登録](https://github.com/msfminue/tel/wiki/%E9%9B%BB%E8%A9%B1%E5%B8%B3%E3%81%AE%E7%99%BB%E9%8C%B2)
    * [電話番号の変更](https://github.com/msfminue/tel/wiki/%E9%9B%BB%E8%A9%B1%E5%B8%B3%E3%81%AE%E5%A4%89%E6%9B%B4%E3%80%80%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7%E3%81%AE%E5%A4%89%E6%9B%B4)
    * [名称の変更](https://github.com/msfminue/tel/wiki/%E9%9B%BB%E8%A9%B1%E5%B8%B3%E3%81%AE%E5%A4%89%E6%9B%B4%E3%80%80%E5%90%8D%E7%A7%B0%E3%81%AE%E5%A4%89%E6%9B%B4)
    * [電話帳の削除](https://github.com/msfminue/tel/wiki/%E9%9B%BB%E8%A9%B1%E5%B8%B3%E3%81%AE%E5%89%8A%E9%99%A4)
-
-* [電話をかける]　
-   * [短縮番号で電話をかける](https://github.com/msfminue/tel/wiki/%E7%9F%AD%E7%B8%AE%E7%95%AA%E5%8F%B7%E3%81%A7%E9%9B%BB%E8%A9%B1%E3%82%92%E3%81%8B%E3%81%91%E3%82%8B)
-   * [名称で検索して電話をかける](https://github.com/msfminue/tel/wiki/%E5%90%8D%E7%A7%B0%E3%81%A7%E6%A4%9C%E7%B4%A2%E3%81%97%E3%81%A6%E9%9B%BB%E8%A9%B1%E3%82%92%E3%81%8B%E3%81%91%E3%82%8B)
-   * [履歴から電話をかける](https://github.com/msfminue/tel/wiki/%E5%B1%A5%E6%AD%B4%E3%81%8B%E3%82%89%E9%9B%BB%E8%A9%B1%E3%82%92%E3%81%8B%E3%81%91%E3%82%8B)
 
 * [ワンタッチボタン操作]
    * [ワンタッチ短縮の登録](https://github.com/msfminue/tel/wiki/%E3%83%AF%E3%83%B3%E3%82%BF%E3%83%83%E3%83%81%E7%9F%AD%E7%B8%AE%E3%81%AE%E7%99%BB%E9%8C%B2)
