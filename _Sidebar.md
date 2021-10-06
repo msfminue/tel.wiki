@@ -17,7 +17,7 @@
    * [ワンタッチ短縮の登録](https://github.com/msfminue/tel/wiki/%E3%83%AF%E3%83%B3%E3%82%BF%E3%83%83%E3%83%81%E7%9F%AD%E7%B8%AE%E3%81%AE%E7%99%BB%E9%8C%B2)
    * [ワンタッチ短縮の削除](https://github.com/msfminue/tel/wiki/%E3%83%AF%E3%83%B3%E3%82%BF%E3%83%83%E3%83%81%E7%9F%AD%E7%B8%AE%E3%81%AE%E5%89%8A%E9%99%A4)
 
-* [録音操作]
+* [録音操作] 注）初期設定必須
    * [自分の電話機に録音する](https://github.com/msfminue/tel/wiki/%E8%87%AA%E5%88%86%E3%81%AE%E9%9B%BB%E8%A9%B1%E6%A9%9F%E3%81%AB%E9%8C%B2%E9%9F%B3%E3%81%99%E3%82%8B)
    * [他の電話機に録音する](https://github.com/msfminue/tel/wiki/%E4%BB%96%E3%81%AE%E9%9B%BB%E8%A9%B1%E6%A9%9F%E3%81%AB%E9%8C%B2%E9%9F%B3%E3%81%99%E3%82%8B)
    * [後で聞いたメッセージを残す](https://github.com/msfminue/tel/wiki/%E5%BE%8C%E3%81%A7%E8%81%9E%E3%81%84%E3%81%9F%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%82%92%E6%AE%8B%E3%81%99)
